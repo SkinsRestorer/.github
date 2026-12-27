@@ -1,6 +1,6 @@
 # Get help
 
-Read the [README](README.md) and [contribution guide](CONTRIBUTING.md) for setup and development instructions.
+For setup, [match the release to your server](https://skinsrestorer.net/docs/installation/requirements) and follow the [installation guide](https://skinsrestorer.net/docs/installation). If you already installed it, [check common problems](https://skinsrestorer.net/docs/troubleshooting/common-issues).
 For usage questions, use [SkinsRestorer Discord](https://skinsrestorer.net/discord).
 
 For a reproducible defect or feature request, use [the issue tracker](https://github.com/SkinsRestorer/SkinsRestorer/issues).
